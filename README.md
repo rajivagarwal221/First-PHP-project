@@ -21,7 +21,7 @@ MedSync is a clean and lightweight web-based Patient Management System built usi
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/workspace220106/First-PHP-project.git
+   git clone https://github.com/rajivagarwal221/First-PHP-project.git
    cd First-PHP-project
    ```
 
@@ -70,4 +70,4 @@ Alternatively, you can register a new account by clicking the **Register** link 
 
 ## License
 
-This project is open-source and licensed under the [MIT license](LICENSE).
+This project is open-source under the MIT license.
